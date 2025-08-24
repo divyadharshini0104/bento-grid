@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media AI Grid</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 200px;
+    gap: 1rem;
+    max-width: 1200px;
+    width: 100%;
+  }
+
+  .card {
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: #000;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Background colors */
+  .peach { background-color: #fbe9e0; }
+  .yellow { background-color: #f8c94a; }
+  .white { background-color: #fff; }
+  .purple { background-color: #8b6cfb; color: #fff; }
+  .lavender { background-color: #e7dbff; }
+
+  /* Text styles */
+  h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.4rem;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  /* Grid placement to match design */
+  .card1 { grid-column: 1 / 2; grid-row: 1 / 3; }
+  .card2 { grid-column: 2 / 4; grid-row: 1 / 2; }
+  .card3 { grid-column: 4 / 5; grid-row: 1 / 3; }
+  .card4 { grid-column: 1 / 2; grid-row: 3 / 5; }
+  .card5 { grid-column: 2 / 3; grid-row: 2 / 3; }
+  .card6 { grid-column: 3 / 4; grid-row: 2 / 3; }
+  .card7 { grid-column: 2 / 3; grid-row: 3 / 4; }
+  .card8 { grid-column: 3 / 5; grid-row: 3 / 4; }
+
+  /* Responsive adjustments */
+  @media (max-width: 900px) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: auto;
+    }
+    .card {
+      grid-column: auto !important;
+      grid-row: auto !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="grid">
+  <div class="card peach card1">
+    <h2>Create and schedule content <span style="color:purple">quicker.</span></h2>
+    <button style="margin-top:1rem;padding:0.5rem 1rem;border:none;border-radius:20px;background:#ffca8c;">Create Post →</button>
+  </div>
+
+  <div class="card purple card2">
+    <h2>Social Media <span style="color:#f8c94a;">10x</span> <em>Faster</em> with AI</h2>
+    <p>⭐⭐⭐⭐⭐ Over 4,000 5-star reviews</p>
+  </div>
+
+  <div class="card lavender card3">
+    <h2>Schedule to social media.</h2>
+    <p>Optimize post timings to publish content at the perfect time for your audience.</p>
+  </div>
+
+  <div class="card yellow card4">
+    <h2>Write your content using AI.</h2>
+    <p>“Give me 5 tips to grow my followers…”</p>
+  </div>
+
+  <div class="card white card5">
+    <h2>Manage multiple accounts and platforms.</h2>
+  </div>
+
+  <div class="card yellow card6">
+    <h2>Maintain a consistent posting schedule.</h2>
+    <p>August 2024 Week 1 ✅✅✅</p>
+  </div>
+
+  <div class="card white card7">
+    <h2>>56%</h2>
+    <p>faster audience growth</p>
+  </div>
+
+  <div class="card purple card8">
+    <h2>Grow followers with non-stop content.</h2>
+    <p>Follower Growth: 20,642 (+40%)</p>
+  </div>
+</div>
+
+</body>
+</html>
